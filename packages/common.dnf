@@ -5,6 +5,7 @@ file
 findutils
 fish
 fzf
+gcc
 git
 git-core
 gzip
@@ -18,4 +19,5 @@ unzip
 util-linux
 wget
 which
+xclip
 xz
