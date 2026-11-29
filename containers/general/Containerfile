@@ -1,0 +1,4 @@
+COPY packages.dnf /tmp/packages.dnf
+
+RUN dnf install -y $(cat /tmp/packages.dnf) \
+ && dnf clean all
