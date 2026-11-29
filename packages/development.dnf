@@ -1,0 +1,10 @@
+cmake
+gcc
+gcc-c++
+gdb
+libffi-devel
+make
+ninja-build
+openssl-devel
+pkgconf-pkg-config
+zlib-devel

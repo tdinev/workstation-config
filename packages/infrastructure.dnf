@@ -1,0 +1,7 @@
+bind-utils
+ca-certificates
+iproute
+iputils
+nmap-ncat
+openssl
+traceroute
