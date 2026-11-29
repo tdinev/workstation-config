@@ -5,10 +5,10 @@ default:
 
 build image:
     podman build \
-      --build-arg FEDORA_VERSION={{FEDORA_VERSION}} \
-      --build-arg IMAGE_VERSION={{IMAGE_VERSION}} \
+      --build-arg FEDORA_VERSION="$FEDORA_VERSION" \
+      --build-arg IMAGE_VERSION="$IMAGE_VERSION" \
       --file containers/{{image}}/Containerfile \
-      --tag tdinev/fedora-{{image}}:{{IMAGE_VERSION}} \
+      --tag tdinev/fedora-{{image}}:"$IMAGE_VERSION" \
       containers/{{image}}
 
 general:
@@ -31,7 +31,7 @@ all:
 
 toolbox image:
     toolbox create \
-      --image tdinev/fedora-{{image}}:{{IMAGE_VERSION}} \
+      --image tdinev/fedora-{{image}}:"$IMAGE_VERSION" \
       {{image}}
 
 rebuild:
