@@ -33,6 +33,12 @@ sudo ostree admin pin <index> # pins release <index>
 sudo ostree admin pin <index> --unpin # unpins release <index>
 ```
 
+### Cleaning up releases
+
+```bash
+rpm-ostree cleanup --rollback
+```
+
 ## Environments
 
 | Toolbox | Purpose |
